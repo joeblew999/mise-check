@@ -31,8 +31,8 @@ skills.fetch = false
 
 [tools]
 usage = { version = "7.2.0", workflow = "publish-cli.yml" }    # --help and tab-completion for the tasks' flags
-goreleaser = "2.20.0"   # the release's binaries (.goreleaser.yaml)
-"go:github.com/oligot/go-mod-upgrade" = "0.13.0"   # the Go module upgrader update-go runs: the pin of cmd/mise-check's goModUpgrade (TestPin), here so update-mise moves it and no importer's go.mod carries it
+goreleaser = "latest"   # the release's binaries (.goreleaser.yaml)
+"go:github.com/oligot/go-mod-upgrade" = "latest"   # the Go module upgrader update-go runs: the pin of cmd/mise-check's goModUpgrade (TestPin), here so update-mise moves it and no importer's go.mod carries it
 
 [tasks."root:ci"]
 description = "What GitHub's CI runs (ci.yml runs exactly this), here the same: root:verify, then new-tool:e2e, a new mise tool repo made by new-tool, its own root:verify run. new-tool:e2e isn't in root:verify, which it runs in the repo it makes: there, it would make one again"
